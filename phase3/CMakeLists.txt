@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.13)
+project(NDNMesh_Phase3 CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_executable(ndn_live core/packet.cpp core/sha256.cpp core/forwarder.cpp host/snapshot.cpp host/node.cpp ../phase2/llm/tiny_runtime.cpp)
+target_include_directories(ndn_live PRIVATE core llm ../phase2/llm host)
+target_compile_options(ndn_live PRIVATE -O2 -Wall -Wextra -fno-rtti -fno-exceptions)

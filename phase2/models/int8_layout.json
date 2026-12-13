@@ -1,0 +1,190 @@
+{
+  "tok_embeddings.weight": {
+    "offset": 0,
+    "bytes": 34816
+  },
+  "layers.0.attention.wq.weight": {
+    "offset": 34816,
+    "bytes": 4352
+  },
+  "layers.0.attention.wk.weight": {
+    "offset": 39168,
+    "bytes": 2176
+  },
+  "layers.0.attention.wv.weight": {
+    "offset": 41344,
+    "bytes": 2176
+  },
+  "layers.0.attention.wo.weight": {
+    "offset": 43520,
+    "bytes": 4352
+  },
+  "layers.0.feed_forward.w1.weight": {
+    "offset": 47872,
+    "bytes": 11696
+  },
+  "layers.0.feed_forward.w2.weight": {
+    "offset": 59568,
+    "bytes": 11264
+  },
+  "layers.0.feed_forward.w3.weight": {
+    "offset": 70832,
+    "bytes": 11696
+  },
+  "layers.0.attention_norm.weight": {
+    "offset": 82528,
+    "bytes": 256
+  },
+  "layers.0.ffn_norm.weight": {
+    "offset": 82784,
+    "bytes": 256
+  },
+  "layers.1.attention.wq.weight": {
+    "offset": 83040,
+    "bytes": 4352
+  },
+  "layers.1.attention.wk.weight": {
+    "offset": 87392,
+    "bytes": 2176
+  },
+  "layers.1.attention.wv.weight": {
+    "offset": 89568,
+    "bytes": 2176
+  },
+  "layers.1.attention.wo.weight": {
+    "offset": 91744,
+    "bytes": 4352
+  },
+  "layers.1.feed_forward.w1.weight": {
+    "offset": 96096,
+    "bytes": 11696
+  },
+  "layers.1.feed_forward.w2.weight": {
+    "offset": 107792,
+    "bytes": 11264
+  },
+  "layers.1.feed_forward.w3.weight": {
+    "offset": 119056,
+    "bytes": 11696
+  },
+  "layers.1.attention_norm.weight": {
+    "offset": 130752,
+    "bytes": 256
+  },
+  "layers.1.ffn_norm.weight": {
+    "offset": 131008,
+    "bytes": 256
+  },
+  "layers.2.attention.wq.weight": {
+    "offset": 131264,
+    "bytes": 4352
+  },
+  "layers.2.attention.wk.weight": {
+    "offset": 135616,
+    "bytes": 2176
+  },
+  "layers.2.attention.wv.weight": {
+    "offset": 137792,
+    "bytes": 2176
+  },
+  "layers.2.attention.wo.weight": {
+    "offset": 139968,
+    "bytes": 4352
+  },
+  "layers.2.feed_forward.w1.weight": {
+    "offset": 144320,
+    "bytes": 11696
+  },
+  "layers.2.feed_forward.w2.weight": {
+    "offset": 156016,
+    "bytes": 11264
+  },
+  "layers.2.feed_forward.w3.weight": {
+    "offset": 167280,
+    "bytes": 11696
+  },
+  "layers.2.attention_norm.weight": {
+    "offset": 178976,
+    "bytes": 256
+  },
+  "layers.2.ffn_norm.weight": {
+    "offset": 179232,
+    "bytes": 256
+  },
+  "layers.3.attention.wq.weight": {
+    "offset": 179488,
+    "bytes": 4352
+  },
+  "layers.3.attention.wk.weight": {
+    "offset": 183840,
+    "bytes": 2176
+  },
+  "layers.3.attention.wv.weight": {
+    "offset": 186016,
+    "bytes": 2176
+  },
+  "layers.3.attention.wo.weight": {
+    "offset": 188192,
+    "bytes": 4352
+  },
+  "layers.3.feed_forward.w1.weight": {
+    "offset": 192544,
+    "bytes": 11696
+  },
+  "layers.3.feed_forward.w2.weight": {
+    "offset": 204240,
+    "bytes": 11264
+  },
+  "layers.3.feed_forward.w3.weight": {
+    "offset": 215504,
+    "bytes": 11696
+  },
+  "layers.3.attention_norm.weight": {
+    "offset": 227200,
+    "bytes": 256
+  },
+  "layers.3.ffn_norm.weight": {
+    "offset": 227456,
+    "bytes": 256
+  },
+  "layers.4.attention.wq.weight": {
+    "offset": 227712,
+    "bytes": 4352
+  },
+  "layers.4.attention.wk.weight": {
+    "offset": 232064,
+    "bytes": 2176
+  },
+  "layers.4.attention.wv.weight": {
+    "offset": 234240,
+    "bytes": 2176
+  },
+  "layers.4.attention.wo.weight": {
+    "offset": 236416,
+    "bytes": 4352
+  },
+  "layers.4.feed_forward.w1.weight": {
+    "offset": 240768,
+    "bytes": 11696
+  },
+  "layers.4.feed_forward.w2.weight": {
+    "offset": 252464,
+    "bytes": 11264
+  },
+  "layers.4.feed_forward.w3.weight": {
+    "offset": 263728,
+    "bytes": 11696
+  },
+  "layers.4.attention_norm.weight": {
+    "offset": 275424,
+    "bytes": 256
+  },
+  "layers.4.ffn_norm.weight": {
+    "offset": 275680,
+    "bytes": 256
+  },
+  "norm.weight": {
+    "offset": 275936,
+    "bytes": 256
+  }
+}
