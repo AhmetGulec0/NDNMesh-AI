@@ -1,0 +1,22 @@
+{
+  "started_utc": "2026-12-12T05:07:51.196722+00:00",
+  "ended_utc": "2026-12-12T05:18:33.999889+00:00",
+  "actual_elapsed_seconds": 600.334588836,
+  "completed_600_seconds": true,
+  "returncodes": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "requested": 590,
+  "delivered": 590,
+  "failed": 0,
+  "strategy": "LLM_FORWARDING",
+  "cache": false,
+  "environment": "five actual Phase 2 C++ processes, Linux loopback UDP",
+  "physical_test": false,
+  "utc_wall_elapsed_seconds": 642.803167,
+  "clock_note": "600.335 seconds Linux monotonic; UTC wall difference includes host/VM scheduling or suspension effects"
+}

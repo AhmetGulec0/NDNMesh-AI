@@ -1,0 +1,24 @@
+classDiagram
+ class Node {
+ +receive()
+ +request()
+ +tick()
+ -Pit pit_[16]
+ -Fib fib_[8]
+ -Cs cs_[8]
+ }
+ class Transport {
+ +send()
+ +event()
+ }
+ class ForwardingStrategy {
+ +faces()
+ +observe()
+ +decision()
+ }
+ Node --> Transport
+ Node --> ForwardingStrategy
+ ForwardingStrategy <|-- Flooding
+ ForwardingStrategy <|-- SelfLearning
+ ForwardingStrategy <|-- LlmForwarding
+ LlmForwarding --> TinyStoriesRuntime

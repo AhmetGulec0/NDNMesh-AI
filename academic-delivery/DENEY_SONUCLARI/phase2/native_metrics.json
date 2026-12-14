@@ -1,0 +1,66 @@
+{
+  "environment": "WSL native C++ INT8 autoregressive inference, no Python server",
+  "samples": 2000,
+  "accuracy": 0.9485,
+  "macro_f1": 0.9436936475098573,
+  "invalid_rate": 0.0,
+  "mean_inference_ms": 7.0931750000000005,
+  "workspace_bytes": 87008,
+  "model_bytes": 276192,
+  "confusion_matrix": [
+    [
+      305,
+      3,
+      4,
+      6,
+      15,
+      0,
+      0
+    ],
+    [
+      8,
+      259,
+      3,
+      3,
+      10,
+      0,
+      0
+    ],
+    [
+      3,
+      6,
+      282,
+      1,
+      9,
+      0,
+      0
+    ],
+    [
+      3,
+      5,
+      2,
+      252,
+      12,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      297,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      2,
+      502,
+      0
+    ]
+  ]
+}

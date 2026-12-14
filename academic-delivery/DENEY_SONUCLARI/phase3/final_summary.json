@@ -1,0 +1,263 @@
+{
+  "main_success": 1800,
+  "main_total": 1800,
+  "llm_decisions": 780,
+  "fallbacks": 2,
+  "inference_mean_ms": 9.246602564102565,
+  "endurance": {
+    "started_utc": "2026-12-12T05:07:51.196722+00:00",
+    "ended_utc": "2026-12-12T05:18:33.999889+00:00",
+    "actual_elapsed_seconds": 600.334588836,
+    "completed_600_seconds": true,
+    "returncodes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "requested": 590,
+    "delivered": 590,
+    "failed": 0,
+    "strategy": "LLM_FORWARDING",
+    "cache": false,
+    "environment": "five actual Phase 2 C++ processes, Linux loopback UDP",
+    "physical_test": false,
+    "utc_wall_elapsed_seconds": 642.803167,
+    "clock_note": "600.335 seconds Linux monotonic; UTC wall difference includes host/VM scheduling or suspension effects"
+  },
+  "integrity_files": 53,
+  "integrity_pass": true,
+  "failure": [
+    {
+      "experiment": "FLOODING_h3_cs0_failure",
+      "requested": 20,
+      "planned": 20,
+      "successful": 19,
+      "failed": 1,
+      "not_issued": 0,
+      "satisfaction_rate": 0.95,
+      "mean_rtt_ms": 194.21052631578948,
+      "median_rtt_ms": 188,
+      "p95_rtt_ms": 279,
+      "rtt_denominator": "successful Interests only; failures retained in requests.csv and satisfaction denominator",
+      "wire_packets": 137,
+      "cache_hits": 0,
+      "cache_hit_rate_per_interest_rx": 0.0,
+      "consumer_cache_hit_rate": 0.0,
+      "model_decisions": 0,
+      "fallback_events": 0,
+      "fallback_events_per_model_decision": null,
+      "mean_llm_inference_ms": null,
+      "p95_llm_inference_ms": null,
+      "peak_rss_kib_by_node": {
+        "A": 21700,
+        "B": 21700,
+        "C": 21700,
+        "D": 21700,
+        "E": 21700
+      },
+      "occupancy": {
+        "pit": {
+          "capacity_per_node": 16,
+          "sampled_mean_fraction": 0.021921641791044777,
+          "sampled_max_fraction": 0.0625
+        },
+        "fib": {
+          "capacity_per_node": 8,
+          "sampled_mean_fraction": 0.07882462686567164,
+          "sampled_max_fraction": 0.125
+        },
+        "cs": {
+          "capacity_per_node": 8,
+          "sampled_mean_fraction": 0.0,
+          "sampled_max_fraction": 0.0
+        }
+      },
+      "physical_test": false,
+      "strategy": "FLOODING",
+      "hops": 3,
+      "cache_enabled": false,
+      "seed_core": 42,
+      "seed_transport": "no loss; fixed 2 ms delay",
+      "elapsed_seconds": 6.597094911000113,
+      "B_down_ms": 1738673,
+      "recovery_to_first_data_ms": 1491,
+      "D_learned_faces": [
+        "B",
+        "B",
+        "B",
+        "B",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C"
+      ]
+    },
+    {
+      "experiment": "SELF_LEARNING_h3_cs0_failure",
+      "requested": 20,
+      "planned": 20,
+      "successful": 20,
+      "failed": 0,
+      "not_issued": 0,
+      "satisfaction_rate": 1.0,
+      "mean_rtt_ms": 216.05,
+      "median_rtt_ms": 186.0,
+      "p95_rtt_ms": 243,
+      "rtt_denominator": "successful Interests only; failures retained in requests.csv and satisfaction denominator",
+      "wire_packets": 124,
+      "cache_hits": 0,
+      "cache_hit_rate_per_interest_rx": 0.0,
+      "consumer_cache_hit_rate": 0.0,
+      "model_decisions": 0,
+      "fallback_events": 2,
+      "fallback_events_per_model_decision": null,
+      "mean_llm_inference_ms": null,
+      "p95_llm_inference_ms": null,
+      "peak_rss_kib_by_node": {
+        "A": 21700,
+        "B": 21700,
+        "C": 21700,
+        "D": 21700,
+        "E": 21700
+      },
+      "occupancy": {
+        "pit": {
+          "capacity_per_node": 16,
+          "sampled_mean_fraction": 0.020918367346938777,
+          "sampled_max_fraction": 0.0625
+        },
+        "fib": {
+          "capacity_per_node": 8,
+          "sampled_mean_fraction": 0.07857142857142857,
+          "sampled_max_fraction": 0.125
+        },
+        "cs": {
+          "capacity_per_node": 8,
+          "sampled_mean_fraction": 0.0,
+          "sampled_max_fraction": 0.0
+        }
+      },
+      "physical_test": false,
+      "strategy": "SELF_LEARNING",
+      "hops": 3,
+      "cache_enabled": false,
+      "seed_core": 42,
+      "seed_transport": "no loss; fixed 2 ms delay",
+      "elapsed_seconds": 6.011164344000008,
+      "B_down_ms": 1687926,
+      "recovery_to_first_data_ms": 735,
+      "D_learned_faces": [
+        "B",
+        "B",
+        "B",
+        "B",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C"
+      ]
+    },
+    {
+      "experiment": "LLM_FORWARDING_h3_cs0_failure",
+      "requested": 20,
+      "planned": 20,
+      "successful": 20,
+      "failed": 0,
+      "not_issued": 0,
+      "satisfaction_rate": 1.0,
+      "mean_rtt_ms": 216.3,
+      "median_rtt_ms": 185.5,
+      "p95_rtt_ms": 255,
+      "rtt_denominator": "successful Interests only; failures retained in requests.csv and satisfaction denominator",
+      "wire_packets": 123,
+      "cache_hits": 0,
+      "cache_hit_rate_per_interest_rx": 0.0,
+      "consumer_cache_hit_rate": 0.0,
+      "model_decisions": 60,
+      "fallback_events": 2,
+      "fallback_events_per_model_decision": 0.03333333333333333,
+      "mean_llm_inference_ms": 8.510583333333333,
+      "p95_llm_inference_ms": 11.316,
+      "peak_rss_kib_by_node": {
+        "A": 21700,
+        "B": 21700,
+        "C": 21700,
+        "D": 21700,
+        "E": 21700
+      },
+      "occupancy": {
+        "pit": {
+          "capacity_per_node": 16,
+          "sampled_mean_fraction": 0.021595528455284552,
+          "sampled_max_fraction": 0.0625
+        },
+        "fib": {
+          "capacity_per_node": 8,
+          "sampled_mean_fraction": 0.07876016260162602,
+          "sampled_max_fraction": 0.125
+        },
+        "cs": {
+          "capacity_per_node": 8,
+          "sampled_mean_fraction": 0.0,
+          "sampled_max_fraction": 0.0
+        }
+      },
+      "physical_test": false,
+      "strategy": "LLM_FORWARDING",
+      "hops": 3,
+      "cache_enabled": false,
+      "seed_core": 42,
+      "seed_transport": "no loss; fixed 2 ms delay",
+      "elapsed_seconds": 6.032758906000026,
+      "B_down_ms": 1738789,
+      "recovery_to_first_data_ms": 730,
+      "D_learned_faces": [
+        "B",
+        "B",
+        "B",
+        "B",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C",
+        "C"
+      ]
+    }
+  ]
+}

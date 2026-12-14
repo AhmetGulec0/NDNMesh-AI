@@ -1,0 +1,7 @@
+flowchart LR
+ B[B kapalı] --> T[PIT timeout]
+ T --> F[Yeni Nonce ve açık FALLBACK]
+ F --> C[C üzerinden Interest]
+ C --> A[A üretici]
+ A --> D[Data: C, D, E]
+ D --> L[D FIB: C öğrenilir]

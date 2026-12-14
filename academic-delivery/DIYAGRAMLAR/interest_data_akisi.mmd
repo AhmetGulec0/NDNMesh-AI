@@ -1,0 +1,13 @@
+flowchart TD
+ R[Paket al] --> V{TLV ve komşu geçerli mi?}
+ V -->|Hayır| X[DROP]
+ V -->|Interest| N[Nonce ve HopLimit denetimi]
+ N --> C{Üretici veya taze CS?}
+ C -->|Evet| D[Data yanıtla]
+ C -->|Hayır| P[PIT birleştir veya oluştur]
+ P --> F[Strateji ve uygun yüz denetimi]
+ F --> T[Gerçek UDP gönder]
+ V -->|Data| M{Digest ve PIT geçerli mi?}
+ M -->|Evet| L[FIB öğren ve CS ekle]
+ L --> S[PIT downstream yüzlerine Data]
+ M -->|Hayır| X

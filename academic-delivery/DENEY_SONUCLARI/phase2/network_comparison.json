@@ -1,0 +1,250 @@
+[
+  {
+    "case": "normal",
+    "strategy": "FLOODING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 177.66666666666666,
+    "tx": 24,
+    "fallbacks": 0,
+    "model_calls": 0,
+    "fallback_reasons": [],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "C",
+      "B",
+      "B"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "normal",
+    "strategy": "SELF_LEARNING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 159.0,
+    "tx": 20,
+    "fallbacks": 0,
+    "model_calls": 0,
+    "fallback_reasons": [],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "B",
+      "B",
+      "B"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "normal",
+    "strategy": "LLM_FORWARDING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 155.66666666666666,
+    "tx": 18,
+    "fallbacks": 0,
+    "model_calls": 9,
+    "fallback_reasons": [],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "B",
+      "B",
+      "B"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "failure",
+    "strategy": "FLOODING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 189.33333333333334,
+    "tx": 21,
+    "fallbacks": 0,
+    "model_calls": 0,
+    "fallback_reasons": [],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "B",
+      "C",
+      "C"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "failure",
+    "strategy": "SELF_LEARNING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 391.3333333333333,
+    "tx": 22,
+    "fallbacks": 2,
+    "model_calls": 0,
+    "fallback_reasons": [
+      "FLOODING"
+    ],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "B",
+      "C",
+      "C"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "failure",
+    "strategy": "LLM_FORWARDING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 390.0,
+    "tx": 21,
+    "fallbacks": 2,
+    "model_calls": 9,
+    "fallback_reasons": [
+      "FLOODING"
+    ],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "B",
+      "C",
+      "C"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "B_delay",
+    "strategy": "FLOODING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 198.66666666666666,
+    "tx": 24,
+    "fallbacks": 0,
+    "model_calls": 0,
+    "fallback_reasons": [],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "C",
+      "C",
+      "C"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "B_delay",
+    "strategy": "SELF_LEARNING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 191.33333333333334,
+    "tx": 20,
+    "fallbacks": 0,
+    "model_calls": 0,
+    "fallback_reasons": [],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "C",
+      "C",
+      "C"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "B_delay",
+    "strategy": "LLM_FORWARDING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 383.0,
+    "tx": 28,
+    "fallbacks": 3,
+    "model_calls": 11,
+    "fallback_reasons": [
+      "FLOODING"
+    ],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "C",
+      "C",
+      "B"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "loss",
+    "strategy": "FLOODING",
+    "requested": 3,
+    "delivered": 2,
+    "rtt_mean_ms": 191.0,
+    "tx": 22,
+    "fallbacks": 0,
+    "model_calls": 0,
+    "fallback_reasons": [],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "B",
+      "B",
+      "C"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "loss",
+    "strategy": "SELF_LEARNING",
+    "requested": 3,
+    "delivered": 0,
+    "rtt_mean_ms": null,
+    "tx": 32,
+    "fallbacks": 4,
+    "model_calls": 0,
+    "fallback_reasons": [
+      "FLOODING"
+    ],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "C",
+      "B",
+      "C"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "loss",
+    "strategy": "LLM_FORWARDING",
+    "requested": 3,
+    "delivered": 2,
+    "rtt_mean_ms": 478.0,
+    "tx": 33,
+    "fallbacks": 5,
+    "model_calls": 12,
+    "fallback_reasons": [
+      "FLOODING"
+    ],
+    "fault_injection_after_real_inference": false,
+    "D_learned_faces": [
+      "B",
+      "C",
+      "C",
+      "C"
+    ],
+    "physical_test": false
+  },
+  {
+    "case": "invalid_injection",
+    "strategy": "LLM_FORWARDING",
+    "requested": 3,
+    "delivered": 3,
+    "rtt_mean_ms": 184.66666666666666,
+    "tx": 33,
+    "fallbacks": 15,
+    "model_calls": 12,
+    "fallback_reasons": [
+      "FLOODING",
+      "INJECTED_INVALID_DECISION"
+    ],
+    "fault_injection_after_real_inference": true,
+    "D_learned_faces": [
+      "C",
+      "B",
+      "C"
+    ],
+    "physical_test": false
+  }
+]

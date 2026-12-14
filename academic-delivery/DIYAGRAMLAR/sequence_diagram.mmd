@@ -1,0 +1,12 @@
+sequenceDiagram
+ participant E as E tüketici
+ participant D as D iletici
+ participant B as B iletici
+ participant A as A üretici
+ E->>D: Interest, Nonce, HopLimit
+ D->>B: Strateji seçimi ve Interest
+ B->>A: Interest
+ A-->>B: Data + DigestSha256
+ B-->>D: PIT eşleşmesi / FIB öğrenme
+ D-->>E: Data, CS ekleme
+ Note over E: DELIVER ve gerçek RTT kaydı

@@ -1,0 +1,6 @@
+flowchart TB
+ UI[Web paneli] -->|HTTP| PY[Python süreç yönetimi]
+ PY -->|stdin| CPP[Beş C++ UDP düğümü]
+ CPP -->|Gerçek JSONL| PY
+ CPP --> NDN[NDN çekirdek + INT8 inference]
+ FW[Pico 2 W firmware: fiziksel test yok] --> NDN
